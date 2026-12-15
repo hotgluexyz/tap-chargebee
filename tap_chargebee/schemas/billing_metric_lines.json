@@ -60,6 +60,9 @@
     "item_price_id": {
       "type": ["null", "string"]
     },
+    "line_type": {
+      "type": ["null", "string"]
+    },
     "lineage_id": {
       "type": ["null", "string"]
     },
